@@ -6,7 +6,7 @@
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Higher-order ANOVA II: The Full Factorial Model &#8212; Linear Models IV: Model Comparisons and the ANOVA</title>
   
@@ -31,10 +31,10 @@
 <link href="_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=a3416100" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="_static/test.css?v=90b7ad94" />
@@ -50,11 +50,11 @@
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
@@ -323,7 +323,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -347,7 +347,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -465,19 +465,22 @@
 <p>In this first plot, there is <em>no interaction</em>. So, this represents the pattern of means when additivity holds. As we can see, there is a constant <em>horizontal</em> difference between <code class="docutils literal notranslate"><span class="pre">B1</span></code> and <code class="docutils literal notranslate"><span class="pre">B2</span></code>, irrespective of the level of Factor A. Similarly, there is a constant <em>vertical</em> difference between the <code class="docutils literal notranslate"><span class="pre">A1</span></code> and <code class="docutils literal notranslate"><span class="pre">A2</span></code>, irrespective of the level of Factor B.</p>
 <div class="cell tag_remove-input docutils container">
 <div class="cell_output docutils container">
-<a class="reference internal image-reference" href="_images/b35828adde2dcaea4a0a645a108ad2c88645239d83d6d644048a558137345e50.png"><img alt="_images/b35828adde2dcaea4a0a645a108ad2c88645239d83d6d644048a558137345e50.png" src="_images/b35828adde2dcaea4a0a645a108ad2c88645239d83d6d644048a558137345e50.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/b35828adde2dcaea4a0a645a108ad2c88645239d83d6d644048a558137345e50.png"><img alt="_images/b35828adde2dcaea4a0a645a108ad2c88645239d83d6d644048a558137345e50.png" src="_images/b35828adde2dcaea4a0a645a108ad2c88645239d83d6d644048a558137345e50.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <p>In the second plot, we see a <em>deviation</em> from parallel lines. This is known as a <em>non-crossover</em> interaction because the lines do not cross. This is typical of the type of interaction where the <em>magnitude</em> of the effect depends upon the level of one of the factors. For instance, is this were our drug <span class="math notranslate nohighlight">\(\times\)</span> diagnosis clinical trial, this sort of pattern could emerge when the drug is <em>more effective</em> in the patient group compared to the control group.</p>
 <div class="cell tag_remove-input docutils container">
 <div class="cell_output docutils container">
-<a class="reference internal image-reference" href="_images/7bc089982151a2a66b3ded29d048e92e2b4e108a7740d699aaff92f4959be4c4.png"><img alt="_images/7bc089982151a2a66b3ded29d048e92e2b4e108a7740d699aaff92f4959be4c4.png" src="_images/7bc089982151a2a66b3ded29d048e92e2b4e108a7740d699aaff92f4959be4c4.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/7bc089982151a2a66b3ded29d048e92e2b4e108a7740d699aaff92f4959be4c4.png"><img alt="_images/7bc089982151a2a66b3ded29d048e92e2b4e108a7740d699aaff92f4959be4c4.png" src="_images/7bc089982151a2a66b3ded29d048e92e2b4e108a7740d699aaff92f4959be4c4.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <p>In the final plot, we see a <em>crossover interaction</em>, so-called because the lines create an x-shape. This form of interaction can be more unusual as it implies a complete reversal of the effect of one factor at different levels of another. In our clinical trial example, this could imply that the patients <em>improve</em> when taking the drug, whereas the controls get <em>worse</em>. This is not implausible. Perhaps without any clinical benefit, the side-effects of the drug are more pronounced in the control group. Of note is that we are better powered to detect cross-over interactions compared to non-crossover. This is because the <em>difference</em> of <em>differences</em> is always larger for a crossover than a non-crossover interaction<a class="footnote-reference brackets" href="#crosspower-foot" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>.</p>
 <div class="cell tag_remove-input docutils container">
 <div class="cell_output docutils container">
-<a class="reference internal image-reference" href="_images/a83918bd6ce9b661fff0a08aa54a4b2413bab3ee4b9ddd4336b1c980b971460d.png"><img alt="_images/a83918bd6ce9b661fff0a08aa54a4b2413bab3ee4b9ddd4336b1c980b971460d.png" src="_images/a83918bd6ce9b661fff0a08aa54a4b2413bab3ee4b9ddd4336b1c980b971460d.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/a83918bd6ce9b661fff0a08aa54a4b2413bab3ee4b9ddd4336b1c980b971460d.png"><img alt="_images/a83918bd6ce9b661fff0a08aa54a4b2413bab3ee4b9ddd4336b1c980b971460d.png" src="_images/a83918bd6ce9b661fff0a08aa54a4b2413bab3ee4b9ddd4336b1c980b971460d.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 </section>
@@ -543,7 +546,12 @@ origin*vs 0 0 0 0 1 0 1 0 0 0 0 0 0 0 1 1 1 0 0 0 0 1 1 1 1 0 0 0 1 0 0 0
 <p class="admonition-title">Multiplication Intuition</p>
 <p>The logic of <em>multiplying</em> two variables to give an interaction effect may not be immediately obvious. The trick here is understanding that multiplying the values of two variables produces a <em>new</em> variable whose value combines the effect of both individual variables together. This can be thought of as <em>scaling</em> one variable by the other. In terms of two continuous predictors, think of the product <span class="math notranslate nohighlight">\(x_{i1}x_{i2}\)</span> as a <em>modulator</em>. When <span class="math notranslate nohighlight">\(x_{i2} = 0\)</span>, the product term contributes <em>nothing</em>. As the value of <span class="math notranslate nohighlight">\(x_{i2}\)</span> <em>increases</em>, the influence of <span class="math notranslate nohighlight">\(x_{i1}\)</span> gets <em>amplified</em>. So, the interaction term acts like a scaling knob that adjusts one predictor’s slope depending on the other predictor’s level. In the context of <em>dummy variables</em>, this amplification only happens when <span class="math notranslate nohighlight">\(x_{i1} = 1\)</span> <em>and</em> <span class="math notranslate nohighlight">\(x_{i2} = 1\)</span>. If either dummy is 0, then the interaction term does nothing. So, in this context, the interaction acts more like a <em>switch</em> that allows it to contribute that <em>little bit extra</em> to one cell of the design. This is all that is needed in order to allow the additive assumption to be lifted and for the estimated cell means to take on the same value as the sample means.</p>
 </div>
-<p>Let us now see what this extra interaction dummy variable does in terms of the definition of the cell means.</p>
+<p>Let us now see what this extra interaction dummy variable actually does. First, the regression model is given as</p>
+<div class="math notranslate nohighlight">
+\[
+\text{MPG}_{i} = \beta_{0} + \left(\beta_{1} \times \text{ORIGIN}_{i}\right) + \left(\beta_{2} \times \text{VS}_{i}\right) + \left(\beta_{3} \times [\text{ORIGIN}_{i} \times \text{VS}_{i}]\right) + \epsilon_{i}
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(\text{ORIGIN}\)</span> and <span class="math notranslate nohighlight">\(\text{VS}\)</span> have the same definitions as previously. Next, we can see how this influences the definition of the cell means</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}
 \begin{alignat*}{4}
@@ -553,7 +561,7 @@ origin*vs 0 0 0 0 1 0 1 0 0 0 0 0 0 0 1 1 1 0 0 0 0 1 1 1 1 0 0 0 1 0 0 0
     \mu_{22} &amp;= \beta_{0} + \underbrace{(\beta_{1} \times \mathbf{1})}_{\texttt{origin}} + \underbrace{(\beta_{2} \times \mathbf{1})}_{\texttt{vs}} &amp;&amp;+ \underbrace{(\beta_{3} \times \mathbf{1})}_{\texttt{origin * vs}} &amp;&amp;= \beta_{0} + \beta_{1} + \beta_{2} + \beta_{3} &amp;&amp;\quad\texttt{(USA,V-shaped)}\\
 \end{alignat*}
 \end{split}\]</div>
-<p>Here it is clear that the interaction effect itself is only added to the definition of <span class="math notranslate nohighlight">\(\mu_{22}\)</span>. The general intuition is that that adding some extra flexibility to the definition of <span class="math notranslate nohighlight">\(\mu_{22}\)</span> is all that is needed to lift the restrictions of the additive model. Adding another parameter here means that the constant row and column effects of the additive model are no longer necessary and the means can become whatever the fitting procedure wants them to be. In the case of least-squares/maximum likelihood, this will be the sample cell means. A more complete exploration for this is given in the drop-down below, if you are interested.</p>
+<p>Here it is clear that the interaction effect itself is only added to the definition of <span class="math notranslate nohighlight">\(\mu_{22}\)</span>. The general intuition is that that adding some extra flexibility to the definition of <span class="math notranslate nohighlight">\(\mu_{22}\)</span> is all that is needed to lift the restrictions of the additive model. Adding another parameter here means that the constant row and column effects of the additive model are no longer necessary and the means can become whatever the fitting procedure wants them to be. In the case of least-squares/maximum likelihood, this will be the sample cell means. A more complete exploration for this is given in the drop-down below.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Connecting Interactions, Cell Means and Multiplying Dummy Variables</p>
 <p>Having a more complete picture of the cell means in both the additive and full factorial models allows us to make a more explicit connection between the interaction effect as a comparison of cell means and the interaction effect as the multiplication of two dummy variables. This gets a bit complicated, hence why this information is <em>optional</em>. However, working through the logic below carefully will provide you with a more complete picture of how all this information fits together.</p>
@@ -625,10 +633,10 @@ F-statistic: 11.84 on 3 and 28 DF,  p-value: 3.466e-05
 </div>
 <p>In terms of the estimated cell means, we can use what we determined above to construct the estimates from this model</p>
 <div class="cell tag_hide-input docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
 </summary>
 <div class="cell_input docutils container">
 <div class="highlight-r notranslate"><div class="highlight"><pre><span></span><span class="n">beta</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">coef</span><span class="p">(</span><span class="n">fullfac.model</span><span class="p">)</span>
@@ -752,7 +760,8 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 </div>
 </div>
 <div class="cell_output docutils container">
-<a class="reference internal image-reference" href="_images/6bdc59bddc0a746c983394af516b535100f1650e9cb0513e60bf0464ae8959ec.png"><img alt="_images/6bdc59bddc0a746c983394af516b535100f1650e9cb0513e60bf0464ae8959ec.png" src="_images/6bdc59bddc0a746c983394af516b535100f1650e9cb0513e60bf0464ae8959ec.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/6bdc59bddc0a746c983394af516b535100f1650e9cb0513e60bf0464ae8959ec.png"><img alt="_images/6bdc59bddc0a746c983394af516b535100f1650e9cb0513e60bf0464ae8959ec.png" src="_images/6bdc59bddc0a746c983394af516b535100f1650e9cb0513e60bf0464ae8959ec.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <p>where it is clear that the two lines are basically parallel, for all practical purposes. As such, we would likely conclude that there is nothing about engine shape that informs where a car is manufactured, nor anything about where a car is manufactured that influences the shape of its engine. In this case, it seems that the additive model is perfectly justified.</p>
@@ -766,10 +775,10 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 <p>As well as the interaction effect, we also have the main effects still present in the full factorial model. However, we now need to be much more careful about how we <em>define</em> and <em>interpret</em> these effects. This is especially true when the interaction is <em>significant</em> or <em>meaningfully large</em> (however you want to define this).</p>
 <p>For the purpose of illustration, we will alter the <code class="docutils literal notranslate"><span class="pre">mtcars</span></code> dataset to create an interaction between <code class="docutils literal notranslate"><span class="pre">origin</span></code> and <code class="docutils literal notranslate"><span class="pre">vs</span></code>. To do so, we add a constant to all the data within only a <em>single cell</em> and then rerun the model<a class="footnote-reference brackets" href="#warning-foot" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a>. The results are shown below.</p>
 <div class="cell tag_hide-input docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
 </summary>
 <div class="cell_input docutils container">
 <div class="highlight-r notranslate"><div class="highlight"><pre><span></span><span class="n">mpg.fake</span><span class="w">          </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">mtcars</span><span class="o">$</span><span class="n">mpg</span><span class="w">                                         </span><span class="c1"># copy mpg</span>
@@ -797,7 +806,8 @@ Residuals 496.26 28
 Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="_images/d0ed9169dbbcedf062a35a145f5bc075be64ce1ec45bcffa699e607dc8fa9c25.png"><img alt="_images/d0ed9169dbbcedf062a35a145f5bc075be64ce1ec45bcffa699e607dc8fa9c25.png" src="_images/d0ed9169dbbcedf062a35a145f5bc075be64ce1ec45bcffa699e607dc8fa9c25.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/d0ed9169dbbcedf062a35a145f5bc075be64ce1ec45bcffa699e607dc8fa9c25.png"><img alt="_images/d0ed9169dbbcedf062a35a145f5bc075be64ce1ec45bcffa699e607dc8fa9c25.png" src="_images/d0ed9169dbbcedf062a35a145f5bc075be64ce1ec45bcffa699e607dc8fa9c25.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <p>Now, we have a (completely fake) two-way interaction. As we can see from the visualisation, this is a non-crossover interaction where the effect of <code class="docutils literal notranslate"><span class="pre">Straight</span></code> vs <code class="docutils literal notranslate"><span class="pre">V-shaped</span></code> differs between the <code class="docutils literal notranslate"><span class="pre">USA</span></code> and <code class="docutils literal notranslate"><span class="pre">Other</span></code> countries of origin.</p>
@@ -808,10 +818,10 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 <h4>Marginal Means in the Additive Model<a class="headerlink" href="#marginal-means-in-the-additive-model" title="Link to this heading">#</a></h4>
 <p>To begin with, recall that main effects concern the comparisons of <em>marginal means</em>. Let us construct the table of cell and marginal means from our earlier <em>additive</em> model.</p>
 <div class="cell tag_hide-input docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
 </summary>
 <div class="cell_input docutils container">
 <div class="highlight-r notranslate"><div class="highlight"><pre><span></span><span class="n">add.mod</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">lm</span><span class="p">(</span><span class="n">mpg</span><span class="w"> </span><span class="o">~</span><span class="w"> </span><span class="n">origin</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">vs</span><span class="p">,</span><span class="w"> </span><span class="n">data</span><span class="o">=</span><span class="n">mtcars</span><span class="p">)</span>
@@ -901,10 +911,10 @@ origin.margin     22.28684   17.87051  20.07868
 <h4>Marginal Means in the Full Factorial Model<a class="headerlink" href="#marginal-means-in-the-full-factorial-model" title="Link to this heading">#</a></h4>
 <p>Now, let us see what happens if we do the same thing in the presence of an <em>interaction</em>. The table of cell means and marginal means derived from the full factorial model is as follows.</p>
 <div class="cell tag_hide-input docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell source</span>
-<span class="expanded">Hide code cell source</span>
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
 </summary>
 <div class="cell_input docutils container">
 <div class="highlight-r notranslate"><div class="highlight"><pre><span></span><span class="n">beta</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">coef</span><span class="p">(</span><span class="n">fake.mod</span><span class="p">)</span>
@@ -969,7 +979,8 @@ origin.margin     25.77045   17.75833  21.76439
 <h3>Type II Effects<a class="headerlink" href="#type-ii-effects" title="Link to this heading">#</a></h3>
 <p>Given everything we have said above, in the presence of an interaction simply averaging the cells and comparing the marginal means is a meaningless endeavour, correct? And yet, this is <em>precisely</em> what the main effects tests produced in statistical software such as SAS and SPSS computes. These are known as Type III effects, as clearly labelled in the ANOVA table from SPSS below.</p>
 <figure class="align-default">
-<a class="reference internal image-reference" href="_images/spss-anova.png"><img alt="_images/spss-anova.png" src="_images/spss-anova.png" style="width: 584.8000000000001px; height: 214.4px;" /></a>
+<a class="reference internal image-reference" href="_images/spss-anova.png"><img alt="_images/spss-anova.png" src="_images/spss-anova.png" style="width: 584.8000000000001px; height: 214.4px;" />
+</a>
 </figure>
 <div class="warning admonition">
 <p class="admonition-title">The Curse of Type III Effects</p>
@@ -1052,23 +1063,23 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 </aside>
 <hr class="footnotes docutils" />
 <aside class="footnote-list brackets">
-<aside class="footnote brackets" id="multiplication-foot" role="note">
+<aside class="footnote brackets" id="multiplication-foot" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
 <p>We will see why this is labelled as one factor <em>multiplied</em> by the other shortly.</p>
 </aside>
-<aside class="footnote brackets" id="crosspower-foot" role="note">
+<aside class="footnote brackets" id="crosspower-foot" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">2</a><span class="fn-bracket">]</span></span>
 <p>This is simply because one of the mean differences is negative and one is positive. If we subtract a positive and negative number, the signs cancel and the effects <em>sum</em>. So, a perfect crossover would be something like <span class="math notranslate nohighlight">\((10 - 5) - (5 - 10) = 5 - (-5) = 5 + 5 = 10\)</span>. A non-crossover would then be something like <span class="math notranslate nohighlight">\((10 - 5) - (6 - 5) = 5 - 1 = 4\)</span>. So the effect is much smaller.</p>
 </aside>
-<aside class="footnote brackets" id="fsqrt-foot" role="note">
+<aside class="footnote brackets" id="fsqrt-foot" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">3</a><span class="fn-bracket">]</span></span>
 <p>If you find it difficult conceptualising magnitudes in terms of variances, you can always re-express an <span class="math notranslate nohighlight">\(F\)</span> in standard deviation terms by taking <span class="math notranslate nohighlight">\(t = \sqrt{F}\)</span>. You can then interpret <span class="math notranslate nohighlight">\(F\)</span> in standard deviation terms, exactly like the <span class="math notranslate nohighlight">\(t\)</span>-statistic. However, it is important to note that this only works when <span class="math notranslate nohighlight">\(df_{1} = 1\)</span>. When <span class="math notranslate nohighlight">\(df_{1} &gt; 1\)</span>, there is no such clear analogue.</p>
 </aside>
-<aside class="footnote brackets" id="warning-foot" role="note">
+<aside class="footnote brackets" id="warning-foot" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">4</a><span class="fn-bracket">]</span></span>
 <p>It goes without saying that this is <em>data tampering</em> and is only being done here for illustrative purposes.</p>
 </aside>
-<aside class="footnote brackets" id="margin-foot" role="note">
+<aside class="footnote brackets" id="margin-foot" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">5</a><span class="fn-bracket">]</span></span>
 <p>Using the same numbers as the other footnote, we would have <span class="math notranslate nohighlight">\((10 + 5)/2 = 7.5\)</span> and <span class="math notranslate nohighlight">\((5 + 10)/2 = 7.5\)</span>. So, although the individual simple effects are different (<span class="math notranslate nohighlight">\(10 - 5 = 5\)</span> and <span class="math notranslate nohighlight">\(5 - 10 = -5\)</span>), the marginal means are identical.</p>
 </aside>
@@ -1136,11 +1147,12 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding-of-an-interaction">Conceptual Understanding of an Interaction</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#interaction-plots">Interaction Plots</a></li>
