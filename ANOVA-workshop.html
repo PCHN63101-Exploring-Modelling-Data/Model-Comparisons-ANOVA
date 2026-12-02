@@ -6,7 +6,7 @@
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>PCHN63101: ANOVA Workshop &#8212; Linear Models IV: Model Comparisons and the ANOVA</title>
   
@@ -31,10 +31,10 @@
 <link href="_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=a3416100" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="_static/test.css?v=90b7ad94" />
@@ -50,11 +50,11 @@
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
@@ -323,7 +323,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -347,7 +347,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -482,7 +482,8 @@ mean in group V-shaped mean in group Straight
 </div>
 </div>
 <div class="cell_output docutils container">
-<a class="reference internal image-reference" href="_images/2f58ff5f649d99ee8a0f030c0f34c83188c5e71560b761a3766fc0955aa2ded1.png"><img alt="_images/2f58ff5f649d99ee8a0f030c0f34c83188c5e71560b761a3766fc0955aa2ded1.png" src="_images/2f58ff5f649d99ee8a0f030c0f34c83188c5e71560b761a3766fc0955aa2ded1.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/2f58ff5f649d99ee8a0f030c0f34c83188c5e71560b761a3766fc0955aa2ded1.png"><img alt="_images/2f58ff5f649d99ee8a0f030c0f34c83188c5e71560b761a3766fc0955aa2ded1.png" src="_images/2f58ff5f649d99ee8a0f030c0f34c83188c5e71560b761a3766fc0955aa2ded1.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <div class="alert alert-block alert-info"> 
@@ -645,7 +646,8 @@ Residuals 452.20 26
 Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 </pre></div>
 </div>
-<a class="reference internal image-reference" href="_images/97bc42f6f1de1aafb4cfbbf0c8ec4352626f15418ffe30a8100abe920435a23e.png"><img alt="_images/97bc42f6f1de1aafb4cfbbf0c8ec4352626f15418ffe30a8100abe920435a23e.png" src="_images/97bc42f6f1de1aafb4cfbbf0c8ec4352626f15418ffe30a8100abe920435a23e.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/97bc42f6f1de1aafb4cfbbf0c8ec4352626f15418ffe30a8100abe920435a23e.png"><img alt="_images/97bc42f6f1de1aafb4cfbbf0c8ec4352626f15418ffe30a8100abe920435a23e.png" src="_images/97bc42f6f1de1aafb4cfbbf0c8ec4352626f15418ffe30a8100abe920435a23e.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <p>Based on these plots, normality seems OK and there are no obvious outliers (using <span class="math notranslate nohighlight">\(|t_{i}| &gt; 3\)</span>). However, the variance looks like it differs across the different cells of the design.</p>
@@ -723,8 +725,10 @@ Degrees of freedom: 32 total; 26 residual
 </div>
 </div>
 <div class="cell_output docutils container">
-<a class="reference internal image-reference" href="_images/86777ea59072583f6c1ce40ea011669e543564fada9db0b0c1179fbcf0ebe52a.png"><img alt="_images/86777ea59072583f6c1ce40ea011669e543564fada9db0b0c1179fbcf0ebe52a.png" src="_images/86777ea59072583f6c1ce40ea011669e543564fada9db0b0c1179fbcf0ebe52a.png" style="width: 420px; height: 420px;" /></a>
-<a class="reference internal image-reference" href="_images/1c2a47454763b02c92cef82a223c494cb6885d5babeb174f907a77017dd2fbe2.png"><img alt="_images/1c2a47454763b02c92cef82a223c494cb6885d5babeb174f907a77017dd2fbe2.png" src="_images/1c2a47454763b02c92cef82a223c494cb6885d5babeb174f907a77017dd2fbe2.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/86777ea59072583f6c1ce40ea011669e543564fada9db0b0c1179fbcf0ebe52a.png"><img alt="_images/86777ea59072583f6c1ce40ea011669e543564fada9db0b0c1179fbcf0ebe52a.png" src="_images/86777ea59072583f6c1ce40ea011669e543564fada9db0b0c1179fbcf0ebe52a.png" style="width: 420px; height: 420px;" />
+</a>
+<a class="reference internal image-reference" href="_images/1c2a47454763b02c92cef82a223c494cb6885d5babeb174f907a77017dd2fbe2.png"><img alt="_images/1c2a47454763b02c92cef82a223c494cb6885d5babeb174f907a77017dd2fbe2.png" src="_images/1c2a47454763b02c92cef82a223c494cb6885d5babeb174f907a77017dd2fbe2.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <p>So, the GLS model is much flatter, suggesting an equalisation of the variance across the cells of the design. We can now consider the ANOVA omnibus effects</p>
@@ -902,7 +906,8 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 </div>
 </div>
 <div class="cell_output docutils container">
-<a class="reference internal image-reference" href="_images/dd001aec4ed480bae7b531b2a1ebced07ae70c43a88f5aaf0658889697360b9f.png"><img alt="_images/dd001aec4ed480bae7b531b2a1ebced07ae70c43a88f5aaf0658889697360b9f.png" src="_images/dd001aec4ed480bae7b531b2a1ebced07ae70c43a88f5aaf0658889697360b9f.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/dd001aec4ed480bae7b531b2a1ebced07ae70c43a88f5aaf0658889697360b9f.png"><img alt="_images/dd001aec4ed480bae7b531b2a1ebced07ae70c43a88f5aaf0658889697360b9f.png" src="_images/dd001aec4ed480bae7b531b2a1ebced07ae70c43a88f5aaf0658889697360b9f.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <p>The easiest way to understand a 3-way interaction is by interpreting it as a test of whether a 2-way interaction differs depending upon the levels of a third factor. In the plot above, we can think of this as testing whether the Drug x Gender effect is different depending upon the level of Risk. The <em>top</em> row shows Drug x Gender when the level of Risk is <em>low</em>, and the <em>bottom</em> row shows Drug x Gender when the level of Risk is <em>high</em>. As we can see, it appears as if the effect is being driven by the difference in high-risk males on drug A compared to high-risk females on drug A.</p>
@@ -914,7 +919,8 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 </div>
 </div>
 <div class="cell_output docutils container">
-<a class="reference internal image-reference" href="_images/c5fc484b0b9542b66b37326503cc9bb968bcac4d509408e0a33072d54ccc8c9e.png"><img alt="_images/c5fc484b0b9542b66b37326503cc9bb968bcac4d509408e0a33072d54ccc8c9e.png" src="_images/c5fc484b0b9542b66b37326503cc9bb968bcac4d509408e0a33072d54ccc8c9e.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/c5fc484b0b9542b66b37326503cc9bb968bcac4d509408e0a33072d54ccc8c9e.png"><img alt="_images/c5fc484b0b9542b66b37326503cc9bb968bcac4d509408e0a33072d54ccc8c9e.png" src="_images/c5fc484b0b9542b66b37326503cc9bb968bcac4d509408e0a33072d54ccc8c9e.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <p>However, we can see that the resultant plot makes a bit of a mess of the factor structure. A better method is to draw the third factor as multiple lines within each panel. We can dictate which factor we want using the <code class="docutils literal notranslate"><span class="pre">lines=</span></code> option. Note that we have to explicitly add the confidence intervals back in, if we want them.</p>
@@ -928,7 +934,8 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 </div>
 </div>
 <div class="cell_output docutils container">
-<a class="reference internal image-reference" href="_images/4ccccc936044737a31a4e5dd1c782a595ca6aad620c428ed0bd4277020e60133.png"><img alt="_images/4ccccc936044737a31a4e5dd1c782a595ca6aad620c428ed0bd4277020e60133.png" src="_images/4ccccc936044737a31a4e5dd1c782a595ca6aad620c428ed0bd4277020e60133.png" style="width: 420px; height: 420px;" /></a>
+<a class="reference internal image-reference" href="_images/4ccccc936044737a31a4e5dd1c782a595ca6aad620c428ed0bd4277020e60133.png"><img alt="_images/4ccccc936044737a31a4e5dd1c782a595ca6aad620c428ed0bd4277020e60133.png" src="_images/4ccccc936044737a31a4e5dd1c782a595ca6aad620c428ed0bd4277020e60133.png" style="width: 420px; height: 420px;" />
+</a>
 </div>
 </div>
 <p>Now we can much more clearly see that the interaction is being driven by the difference between <code class="docutils literal notranslate"><span class="pre">male</span></code> and <code class="docutils literal notranslate"><span class="pre">female</span></code> within the <code class="docutils literal notranslate"><span class="pre">high</span></code> risk category when taking drug <code class="docutils literal notranslate"><span class="pre">A</span></code>.</p>
@@ -1120,11 +1127,12 @@ mod.full |    lm |  39.2 (0.997) |  68.8 (0.975) | 0.710 |     0.656
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#model-assumptions-with-dummy-variables">Model Assumptions with Dummy Variables</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#assumptions-in-a-t-test">Assumptions in a <span class="math notranslate nohighlight">\(t\)</span>-test</a><ul class="nav section-nav flex-column">
